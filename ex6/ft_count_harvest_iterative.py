@@ -1,6 +1,6 @@
-def ft_count_harvest_recursive():
+def ft_count_harvest_iterative():
     days =  int(input("Days until harvest: "))
-    num = int('0');
+    num = int('0')
     while days > num:
         print("Day: ",num)
         num = num + 1
